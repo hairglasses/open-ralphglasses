@@ -40,7 +40,7 @@ go install github.com/hairglasses/open-ralphglasses@v0.1.0
 Latest main:
 
 ```bash
-go install github.com/hairglasses/open-ralphglasses@latest
+go install github.com/hairglasses/open-ralphglasses@main
 ```
 
 From source:
