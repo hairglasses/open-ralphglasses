@@ -1,8 +1,9 @@
 name: ci
 
-# Deprecated automation surface: local `make test` and `make smoke` are the
-# canonical gates. This compatibility workflow is intentionally manual-only.
 on:
+  pull_request:
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
