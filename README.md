@@ -4,6 +4,8 @@
 [![Go](https://img.shields.io/badge/Go-1.23+-00ADD8?logo=go&logoColor=white)](https://go.dev/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+> **[DEPRECATED / SUPERSEDED]:** This repository is superseded by [`hairglasses-oss/ralphglasses`](https://github.com/hairglasses-oss/ralphglasses) (`oss-ralphglasses`) and the active core control-plane implementation. Retained for archival reference only.
+
 Small Go CLI for planning multi-provider agent work.
 
 This is a sanitized public seed of a broader control-plane direction. It keeps the reusable planning, policy, and MCP-style contract surfaces while excluding account data, customer data, host details, and non-public research pipelines.
