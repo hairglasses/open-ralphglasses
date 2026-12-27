@@ -4,7 +4,7 @@
 [![Go](https://img.shields.io/badge/Go-1.23+-00ADD8?logo=go&logoColor=white)](https://go.dev/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-> **[DEPRECATED / SUPERSEDED]:** This repository is superseded by [`hairglasses-oss/ralphglasses`](https://github.com/hairglasses-oss/ralphglasses) (`oss-ralphglasses`) and the active core control-plane implementation. Retained for archival reference only.
+> **Superseded:** This repository is an early public sample and is archived. The code that replaced it is not public yet. It is kept for reference only.
 
 Small Go CLI for planning multi-provider agent work.
 
